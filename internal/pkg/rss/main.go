@@ -7,7 +7,7 @@ import (
 	"fmt"
 
 	"github.com/k3a/html2text"
-	"github.com/mmcdole/gofeed"
+	"github.com/mmcdole/gofeed/v2"
 )
 
 // ErrNoNewsItems is returned when a feed contains no usable items.
